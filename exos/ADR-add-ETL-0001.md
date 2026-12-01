@@ -22,10 +22,10 @@ Accepted
 **Avantages** :
 - nous avons les modules existants, donc pas besoin de réécrire le code
 - nous avons les compétences pour le faire.
-- économique en temps et en argent
+- économique en temps et en argent, chiffrage en développement et TMA
 
 **Inconvénients** :
-- il faudra assurer l'évolution du code existant en cas d'augementation de sources différents
+- il faudra assurer l'évolution du code existant en cas d'augmentation de sources différents
 
 ### Option 2 :  utiliser un "ETL" opensource et gratuit on premise (pentaho, informatica)
 
@@ -51,7 +51,7 @@ Accepted
 pourquoi l'option 1 est retenue:
 - nous avons les modules existants, donc pas besoin de réécrire le code
 - nous avons les compétences pour le faire.
-- pas lignes budgétaires ni temps à allouer
+- pas de lignes budgétaires ni temps à allouer
 
 ## Décision (alternative avec autre contexte)
 pourquoi l'option2 est retenue:
