@@ -1,0 +1,113 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="IQs83-RULpX5fC1tYUWL">
+    <mxGraphModel dx="1107" dy="645" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="HHwDt3sRSiMElAi_7nOi-10" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" value="Apprenant" vertex="1">
+          <mxGeometry height="60" width="30" x="450.2413793103449" y="434.72413793103465" as="geometry" />
+        </mxCell>
+        <mxCell id="HHwDt3sRSiMElAi_7nOi-11" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=none;endArrow=open;endFill=0;dashed=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;entryX=0;entryY=0;entryDx=0;entryDy=0;strokeColor=#A8201A;fontColor=default;" target="HHwDt3sRSiMElAi_7nOi-26" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="740.2413793103449" y="489.72413793103465" as="sourcePoint" />
+            <mxPoint x="800.2413793103449" y="594.7241379310346" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HHwDt3sRSiMElAi_7nOi-12" parent="1" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" value="sélectionner la formation" vertex="1">
+          <mxGeometry height="70" width="140" x="560.2413793103449" y="584.7241379310346" as="geometry" />
+        </mxCell>
+        <mxCell id="HHwDt3sRSiMElAi_7nOi-15" edge="1" parent="1" source="HHwDt3sRSiMElAi_7nOi-10" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.018;entryY=0.364;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;startSize=8;endSize=8;endArrow=none;endFill=0;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="602.7613793103449" y="480.20413793103467" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HHwDt3sRSiMElAi_7nOi-16" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" value="Apprenant loggé" vertex="1">
+          <mxGeometry height="60" width="30" x="450.2413793103449" y="614.7241379310346" as="geometry" />
+        </mxCell>
+        <mxCell id="HHwDt3sRSiMElAi_7nOi-17" edge="1" parent="1" source="HHwDt3sRSiMElAi_7nOi-16" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;fontSize=12;curved=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;" value="Generalizes">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="440.2413793103449" y="664.7241379310346" as="sourcePoint" />
+            <mxPoint x="460.2413793103449" y="514.7241379310346" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HHwDt3sRSiMElAi_7nOi-18" edge="1" parent="1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.049;entryY=0.724;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;startSize=8;endSize=8;endArrow=none;endFill=0;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;" target="HHwDt3sRSiMElAi_7nOi-12">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="470.2413793103449" y="641.7241379310346" as="sourcePoint" />
+            <mxPoint x="593.2413793103449" y="654.7241379310346" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HHwDt3sRSiMElAi_7nOi-19" edge="1" parent="1" source="HHwDt3sRSiMElAi_7nOi-13" style="html=1;verticalAlign=bottom;labelBackgroundColor=none;endArrow=open;endFill=0;dashed=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=0;exitY=0;exitDx=0;exitDy=0;strokeColor=#A8201A;fontColor=default;" target="HHwDt3sRSiMElAi_7nOi-12" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="650.2413793103449" y="664.7241379310346" as="sourcePoint" />
+            <mxPoint x="810.2413793103449" y="664.7241379310346" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HHwDt3sRSiMElAi_7nOi-22" parent="1" style="swimlane;startSize=0;labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" value="" vertex="1">
+          <mxGeometry height="480" width="370" x="530.2413793103449" y="414.72413793103465" as="geometry" />
+        </mxCell>
+        <mxCell id="HHwDt3sRSiMElAi_7nOi-23" parent="HHwDt3sRSiMElAi_7nOi-22" style="html=1;shape=mxgraph.sysml.useCaseExtPt;whiteSpace=wrap;align=center;labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" value="regénérer mot de passe" vertex="1">
+          <mxGeometry height="80" width="160" x="60" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="HHwDt3sRSiMElAi_7nOi-24" connectable="0" parent="HHwDt3sRSiMElAi_7nOi-23" style="resizable=0;html=1;verticalAlign=middle;align=center;labelBackgroundColor=none;fontStyle=1;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" value="s&#39;authentifier" vertex="1">
+          <mxGeometry x="80" y="17" as="geometry">
+            <mxPoint x="-14" y="-6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HHwDt3sRSiMElAi_7nOi-14" parent="HHwDt3sRSiMElAi_7nOi-22" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" value="créer signature" vertex="1">
+          <mxGeometry height="70" width="140" x="19.75999999999999" y="375.28" as="geometry" />
+        </mxCell>
+        <mxCell id="HHwDt3sRSiMElAi_7nOi-13" parent="HHwDt3sRSiMElAi_7nOi-22" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" value="signer la présence" vertex="1">
+          <mxGeometry height="70" width="140" x="119.75999999999999" y="275.28" as="geometry" />
+        </mxCell>
+        <mxCell id="HHwDt3sRSiMElAi_7nOi-20" edge="1" parent="HHwDt3sRSiMElAi_7nOi-22" source="HHwDt3sRSiMElAi_7nOi-13" style="html=1;verticalAlign=bottom;labelBackgroundColor=none;endArrow=open;endFill=0;dashed=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;strokeColor=#A8201A;fontColor=default;" target="HHwDt3sRSiMElAi_7nOi-14" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="277" y="401" as="sourcePoint" />
+            <mxPoint x="250" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HHwDt3sRSiMElAi_7nOi-25" parent="1" style="swimlane;startSize=0;labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" value="" vertex="1">
+          <mxGeometry height="200" width="250" x="960.2413793103449" y="414.72413793103465" as="geometry" />
+        </mxCell>
+        <mxCell id="HHwDt3sRSiMElAi_7nOi-26" parent="HHwDt3sRSiMElAi_7nOi-25" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" value="&lt;div&gt;utiliser l&#39;authenfication&lt;/div&gt;&lt;div&gt;centralisée&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="140" x="40" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="HHwDt3sRSiMElAi_7nOi-27" parent="HHwDt3sRSiMElAi_7nOi-25" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" value="régénérer le mot de passe" vertex="1">
+          <mxGeometry height="70" width="140" x="55" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="HHwDt3sRSiMElAi_7nOi-28" parent="1" style="swimlane;startSize=0;labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" value="" vertex="1">
+          <mxGeometry height="200" width="250" x="960.2413793103449" y="694.7241379310346" as="geometry" />
+        </mxCell>
+        <mxCell id="HHwDt3sRSiMElAi_7nOi-29" parent="HHwDt3sRSiMElAi_7nOi-28" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" value="&lt;div&gt;chercher les données&lt;/div&gt;&lt;div&gt;formations&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="140" x="47" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="HHwDt3sRSiMElAi_7nOi-30" edge="1" parent="1" source="HHwDt3sRSiMElAi_7nOi-12" style="html=1;verticalAlign=bottom;labelBackgroundColor=none;endArrow=open;endFill=0;dashed=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;strokeColor=#A8201A;fontColor=default;" target="HHwDt3sRSiMElAi_7nOi-29" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="720.2413793103449" y="800.7241379310346" as="sourcePoint" />
+            <mxPoint x="756.2413793103449" y="744.7241379310346" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HHwDt3sRSiMElAi_7nOi-31" parent="1" style="shape=note;size=20;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1ba1e2;strokeColor=#006EAF;fontColor=#ffffff;align=left;" value="&lt;div align=&quot;left&quot;&gt;- relation &amp;lt;&amp;lt;include&amp;gt;&amp;gt; : besoin du UC de départ&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;- relation &amp;lt;&amp;lt;extend&amp;gt;&amp;gt;: réalise des points d&#39;extension du UC de départ&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;- délimiter le périmètre de l&#39;application / système ... avec des conteneurs nommés ou non&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;- génralisation (héritage) d&#39;acteurs possible pour simplifier les relations include&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;REM: PAS DE DETAIL (techno / proto /...)&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;REM dans la REM: si le domaine d&#39;activité est clairement technique par nature, on ne va pas improviser un vocabulaire générique pour masquer cet aspect technique.&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="380" x="530.2413793103449" y="924.7241379310346" as="geometry" />
+        </mxCell>
+        <mxCell id="HHwDt3sRSiMElAi_7nOi-32" edge="1" parent="1" source="HHwDt3sRSiMElAi_7nOi-23" style="html=1;verticalAlign=bottom;labelBackgroundColor=none;endArrow=open;endFill=0;dashed=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#A8201A;fontColor=default;" target="HHwDt3sRSiMElAi_7nOi-27" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="860.2413793103449" y="624.7241379310346" as="sourcePoint" />
+            <mxPoint x="1020.2413793103449" y="624.7241379310346" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HHwDt3sRSiMElAi_7nOi-33" edge="1" parent="1" source="HHwDt3sRSiMElAi_7nOi-16" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.217;entryY=0.081;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;startSize=8;endSize=8;endArrow=none;endFill=0;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;" target="HHwDt3sRSiMElAi_7nOi-14">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="520" y="716.7241379310346" as="sourcePoint" />
+            <mxPoint x="616.7586206896551" y="710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HHwDt3sRSiMElAi_7nOi-34" edge="1" parent="1" source="HHwDt3sRSiMElAi_7nOi-16" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;endArrow=none;endFill=0;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" target="HHwDt3sRSiMElAi_7nOi-13">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="570" y="680" as="sourcePoint" />
+            <mxPoint x="670" y="812" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
