@@ -1,0 +1,53 @@
+requirementDiagram
+
+%% package core
+functionalRequirement cloturer_formation {
+    id: F1
+    text: "cloturer formation"
+}
+
+functionalRequirement signer_presences {
+    id: F2
+    text: "signer présences"
+}
+
+functionalRequirement completer_evaluation {
+    id: F3
+    text: "compléter l' évaluation"
+}
+
+requirement utiliser_widget_dnd {
+    id: NF1
+    text: "utiliser un widget D&D"
+}
+
+%% package context
+functionalRequirement selectionner_formation {
+    id: F4
+    text: "sélectionner formation"
+}
+
+functionalRequirement s_authentifier {
+    id: F5
+    text: "s'authentifier"
+}
+
+cloturer_formation - contains -> signer_presences
+cloturer_formation - contains -> completer_evaluation
+signer_presences - derives -> utiliser_widget_dnd
+
+%% F4 demandée par le package core : F1, F2, F3, NF1
+cloturer_formation - derives -> selectionner_formation
+signer_presences - derives -> selectionner_formation
+completer_evaluation - derives -> selectionner_formation
+utiliser_widget_dnd - derives -> selectionner_formation
+
+selectionner_formation - derives -> s_authentifier
+
+classDef utilisability fill:#cce5ff,stroke:#004085,color:#000
+classDef availability fill:#d4edda,stroke:#155724,color:#000
+classDef scalabality fill:#fff3cd,stroke:#856404,color:#000
+classDef simpleExigence fill:#e2e3e5,stroke:#383d41,color:#000
+
+class cloturer_formation,signer_presences,completer_evaluation,selectionner_formation,s_authentifier simpleExigence
+class utiliser_widget_dnd utilisability
