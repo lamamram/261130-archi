@@ -1,5 +1,7 @@
 ## Template pour l'Atelier sur les Attributs de Qualité 
 
+**Méthode** : Quality Attribute Workshop (QAW): Atelier avec les parties prenantes, pendant la réunion de lancement du projet ou des réunions de lancement de milestones
+
 ### Étape 1 : Identifier les Attributs de Qualité Prioritaires
 
 
